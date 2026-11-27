@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page not found · Abdel-Wahab Fekry" noindex>
+  <div class="aurora" aria-hidden="true"><div id="par"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div></div>
+  <main class="nf">
+    <a class="nf-logo" href="/" aria-label="Back to the home page">
+      <svg viewBox="380 258 535 717" aria-hidden="true"><defs><linearGradient id="nfG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient></defs><path fill="url(#nfG)" d="M626 262 773 498 683 498 626 404 524 565 910 563 852 638 384 638Z M528 705 764 705 710 780 604 780 604 970 528 888Z"/></svg>
+    </a>
+    <p class="caption-3 sub">Error 404</p>
+    <h1 class="heading-2 grad">This page isn't on the chart.</h1>
+    <p class="body-3 sub">The link may be old or mistyped. Everything lives on the home page.</p>
+    <a class="btn btn-primary" href="/">Back to the home page</a>
+  </main>
+  <style>
+    .nf{position:relative;z-index:1;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;text-align:center;padding:48px 16px}
+    .nf h1{max-width:680px}
+    .nf p{max-width:480px}
+    .nf-logo svg{height:64px;width:auto;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+    .nf-logo:hover svg{transform:rotate(-8deg)}
+  </style>
+</Base>

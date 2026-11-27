@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Nav from '../components/Nav.astro';
+import Hero from '../components/Hero.astro';
+import Outcomes from '../components/Outcomes.astro';
+import Principle from '../components/Principle.astro';
+import Work from '../components/Work.astro';
+import Method from '../components/Method.astro';
+import Career from '../components/Career.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+---
+<Base>
+  <Nav />
+  <main id="main">
+    <Hero />
+    <Outcomes />
+    <Principle />
+    <Work />
+    <Method />
+    <Career />
+    <Contact />
+  </main>
+  <Footer />
+  <script is:inline src="/site.js"></script>
+</Base>
